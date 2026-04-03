@@ -1,7 +1,7 @@
 Summary:	NSS module to read passwd/group files from alternate locations
 Name:		nss_altfiles
 Version:	2.18.1
-Release:	1
+Release:	2
 License:	LGPL v2+
 Group:		Libraries
 Source0:	https://github.com/aperezdc/nss-altfiles/archive/v%{version}/%{name}-%{version}.tar.gz
