@@ -1,15 +1,15 @@
 Summary:	NSS module to read passwd/group files from alternate locations
 Name:		nss_altfiles
-Version:	2.18.1
-Release:	2
+Version:	2.23.0
+Release:	1
 License:	LGPL v2+
 Group:		Libraries
 Source0:	https://github.com/aperezdc/nss-altfiles/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	9b7974fe70147d38f778b2ef7d153405
+# Source0-md5:	1cb912ab080deafae107cbfb8a31a6f1
 URL:		https://github.com/aperezdc/nss-altfiles
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
-%define		no_install_post_check_so 1 
+%define		no_install_post_check_so 1
 
 %description
 This is a NSS module which can read user information from files in the
@@ -41,4 +41,4 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc README.md
-%attr(755,root,root) /%{_lib}/libnss_altfiles.so.2
+/%{_lib}/libnss_altfiles.so.2
